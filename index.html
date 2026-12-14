@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="meta.title">Dheker Derouiche — Data Science &amp; AI Engineering Student</title>
+  <meta name="description" data-i18n="meta.description" content="Portfolio of Dheker Derouiche, Data Analytics &amp; Science engineering student seeking a Data Science / AI engineering internship in Summer 2027.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true" width="0" height="0" focusable="false">
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3.1-.4 6.4-1.5 6.4-7A5.4 5.4 0 0 0 20 4.8 5.1 5.1 0 0 0 19.9 1S18.7.7 16 2.5a13.4 13.4 0 0 0-7 0C6.3.7 5.1 1 5.1 1A5.1 5.1 0 0 0 5 4.8a5.4 5.4 0 0 0-1.5 3.7c0 5.5 3.3 6.6 6.4 7A3.4 3.4 0 0 0 9 18.1V22"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><path d="M2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 19h16"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M2 13h20"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="m8.5 13-1.5 8 5-3 5 3-1.5-8"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4m-3-11-2 14"/></symbol>
+    <symbol id="i-top" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 17l.7 2.3L22 20l-2.3.7L19 23l-.7-2.3L16 20l2.3-.7z"/></symbol>
+  </svg>
+
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="blob blob-a" aria-hidden="true"></div>
+  <div class="blob blob-b" aria-hidden="true"></div>
+  <div class="blob blob-c" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Dheker Derouiche — home">
+        <span class="brand-mark">DD</span>
+        <span class="brand-text">Dheker<span class="brand-dot">.</span></span>
+      </a>
+      <button class="menu-toggle icon-btn" id="menuToggle" aria-expanded="false" aria-controls="navPanel" data-i18n-aria="nav.menuLabel" aria-label="Open menu">
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg>
+      </button>
+      <div class="nav-panel" id="navPanel">
+        <ul class="nav-links">
+          <li><a href="#home" data-i18n="nav.home">Home</a></li>
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+          <li><a href="#education" data-i18n="nav.education">Education</a></li>
+          <li><a href="#events" data-i18n="nav.events">Events</a></li>
+          <li><a href="#certifications" data-i18n="nav.certifications">Certificates</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <div class="lang-switch" role="group" data-i18n-aria="nav.langLabel" aria-label="Language">
+            <button type="button" data-lang="en" class="active" aria-pressed="true">EN</button>
+            <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+            <button type="button" data-lang="ar" aria-pressed="false">AR</button>
+          </div>
+          <button type="button" class="icon-btn theme-toggle" id="themeToggle" data-i18n-aria="nav.themeLabel" aria-label="Toggle color theme">
+            <svg class="icon theme-icon" aria-hidden="true"><use href="#i-moon"></use></svg>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="badge"><span class="pulse"></span><span data-i18n="hero.badge">Open to Summer 2027 internships</span></span>
+          <h1>
+            <span class="hello" data-i18n="hero.hello">Hi, I'm</span>
+            <span class="hero-name">Dheker Derouiche</span>
+          </h1>
+          <div class="typed-line" aria-live="polite">
+            <span class="typed-prefix">&gt;</span>
+            <span class="typed" id="typedText"></span><span class="caret" aria-hidden="true"></span>
+          </div>
+          <p class="hero-desc" data-i18n="hero.desc">Fourth-year engineering student in Data Analytics &amp; Science at ESPRIT, building LLM and RAG systems that turn AI prototypes into reliable, well-tested products.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects"><span data-i18n="hero.ctaPrimary">Explore my work</span><svg class="icon flip" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <a class="btn btn-ghost" href="Copy%20of%20Science%20and%20Engineering%20Resume%20in%20White%20Black%20Simple%20Style.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg><span data-i18n="hero.ctaSecondary">Download CV</span></a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://github.com/DhekerDerouich" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg><span>GitHub</span></a>
+            <a href="https://www.linkedin.com/in/dheker-derouiche" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg><span>LinkedIn</span></a>
+            <a href="mailto:dhekerderouiche04@gmail.com" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg><span>Email</span></a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><strong data-i18n="hero.stat1Value">4th year</strong><span data-i18n="hero.stat1Label">Engineering student</span></div>
+            <div class="stat"><strong data-i18n="hero.stat2Value">4</strong><span data-i18n="hero.stat2Label">Professional roles</span></div>
+            <div class="stat"><strong data-i18n="hero.stat3Value">3</strong><span data-i18n="hero.stat3Label">Featured projects</span></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="photo-glow" aria-hidden="true"></div>
+          <div class="photo-frame">
+            <img src="moi.jpg" alt="Portrait of Dheker Derouiche" data-i18n-alt="hero.photoAlt">
+          </div>
+          <div class="float-chip chip-one"><svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg><span data-i18n="hero.chip1">Data Science</span></div>
+          <div class="float-chip chip-two"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg><span data-i18n="hero.chip2">LLM &amp; RAG</span></div>
+          <div class="float-chip chip-three"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg><span data-i18n="hero.chip3">Python</span></div>
+        </div>
+      </div>
+      <div class="scroll-hint"><span data-i18n="hero.scroll">Scroll to explore</span><span class="scroll-line" aria-hidden="true"></span></div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Python</span><i></i><span>SQL</span><i></i><span>LangChain</span><i></i><span>RAG</span><i></i><span>OpenAI API</span><i></i><span>Scikit-learn</span><i></i><span>Spark</span><i></i><span>Streamlit</span><i></i><span>Docker</span><i></i><span>Power BI</span><i></i><span>Symfony</span><i></i>
+        <span>Python</span><i></i><span>SQL</span><i></i><span>LangChain</span><i></i><span>RAG</span><i></i><span>OpenAI API</span><i></i><span>Scikit-learn</span><i></i><span>Spark</span><i></i><span>Streamlit</span><i></i><span>Docker</span><i></i><span>Power BI</span><i></i><span>Symfony</span><i></i>
+      </div>
+    </div>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="reveal">
+          <span class="section-label" data-i18n="about.label">About me</span>
+          <h2 data-i18n="about.title">Turning AI prototypes into reliable systems</h2>
+          <p class="lead" data-i18n="about.p1">I'm a fourth-year Data Analytics &amp; Science engineering student at ESPRIT, looking for a Data Science / AI engineering internship in Summer 2027.</p>
+          <p data-i18n="about.p2">During a remote internship at TUT'TOP I built an LLM- and RAG-based customer-intelligence pipeline: scraping public prospect data, detecting buying signals with generative AI, and shipping an interactive Streamlit dashboard backed by SQLite. I care as much about clean data, MVC structure and tests as I do about model quality.</p>
+          <div class="about-facts">
+            <div class="fact"><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg><div><span data-i18n="about.fact1Label">Based in</span><strong data-i18n="about.fact1Value">Hammamet, Nabeul, Tunisia</strong></div></div>
+            <div class="fact"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"></use></svg><div><span data-i18n="about.fact2Label">Looking for</span><strong data-i18n="about.fact2Value">Data Science / AI Engineering internship — Summer 2027</strong></div></div>
+            <div class="fact"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg><div><span data-i18n="about.fact3Label">Core stack</span><strong>Python · SQL · LangChain · Streamlit</strong></div></div>
+          </div>
+        </div>
+        <div class="about-card reveal">
+          <div class="about-card-top"><svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg><span data-i18n="about.cardLabel">Currently focused on</span></div>
+          <ul class="focus-list">
+            <li data-i18n="about.focus1">Retrieval-augmented generation with LangChain</li>
+            <li data-i18n="about.focus2">Robust data pipelines and database design</li>
+            <li data-i18n="about.focus3">MLOps, Docker and CI/CD practices</li>
+            <li data-i18n="about.focus4">Interactive analytics dashboards</li>
+          </ul>
+          <a class="text-link" href="#contact"><span data-i18n="about.cardCta">Let's work together</span><svg class="icon flip" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label" data-i18n="exp.label">Experience</span>
+          <h2 data-i18n="exp.title">Where I've learned by building</h2>
+          <p data-i18n="exp.subtitle">Internships, tutoring and real production constraints.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <div class="timeline-meta"><span class="date" data-i18n="exp.1.date">Jun – Aug 2026</span><span class="type" data-i18n="exp.1.type">Internship · Remote</span></div>
+              <h3 data-i18n="exp.1.role">Data Analyst &amp; AI Engineer Intern</h3>
+              <span class="company">TUT'TOP</span>
+              <ul>
+                <li data-i18n="exp.1.d1">Built a customer-intelligence system automating B2B/B2C prospecting and lead qualification for schools and universities using Python, BeautifulSoup and Requests.</li>
+                <li data-i18n="exp.1.d2">Developed a generative AI + RAG pipeline (OpenAI API, LangChain) to analyze prospect needs and detect buying signals: digital transformation, LMS adoption and plagiarism concerns.</li>
+                <li data-i18n="exp.1.d3">Delivered an interactive Streamlit dashboard for prospects, scores and message export, backed by SQLite.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <div class="timeline-meta"><span class="date" data-i18n="exp.2.date">Aug – Sep 2025</span><span class="type" data-i18n="exp.2.type">Internship</span></div>
+              <h3 data-i18n="exp.2.role">Web Developer Intern</h3>
+              <span class="company">La Paix Poulina Group Holding</span>
+              <ul>
+                <li data-i18n="exp.2.d1">Developed the back end of an intern-management web application (CRUD, authentication) with PHP, Symfony and MySQL.</li>
+                <li data-i18n="exp.2.d2">Analyzed functional requirements, designed the relational database schema, and applied MVC architecture with unit testing.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <div class="timeline-meta"><span class="date" data-i18n="exp.3.date">Aug – Sep 2024</span><span class="type" data-i18n="exp.3.type">Observation</span></div>
+              <h3 data-i18n="exp.3.role">Observation Intern — Telecommunications</h3>
+              <span class="company" data-i18n="exp.3.company">Telecommunications company</span>
+              <ul>
+                <li data-i18n="exp.3.d1">Gained an overview of a telecommunications company's architecture and observed its technical and network environments.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <div class="timeline-meta"><span class="date" data-i18n="exp.4.date">Dec 2026</span><span class="type" data-i18n="exp.4.type">Tutoring</span></div>
+              <h3 data-i18n="exp.4.role">Data Science &amp; Analytics Tutor</h3>
+              <span class="company">Preply</span>
+              <ul>
+                <li data-i18n="exp.4.d1">Provide personalized online tutoring in Data Science and Machine Learning.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label" data-i18n="projects.label">Selected work</span>
+          <h2 data-i18n="projects.title">Projects that solve a real problem</h2>
+          <p data-i18n="projects.subtitle">From data collection to a deployed interface. Filter, then open a card for details.</p>
+        </div>
+        <div class="filters reveal" role="group" data-i18n-aria="projects.filterLabel" aria-label="Filter projects">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true" data-i18n="filter.all">All</button>
+          <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false" data-i18n="filter.ai">AI &amp; LLM</button>
+          <button type="button" class="filter-btn" data-filter="web" aria-pressed="false" data-i18n="filter.web">Web</button>
+          <button type="button" class="filter-btn" data-filter="data" aria-pressed="false" data-i18n="filter.data">Data</button>
+        </div>
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg></div>
+            <span class="project-tag" data-i18n="proj.1.tag">AI Pipeline</span>
+            <h3 data-i18n="proj.1.title">LLM &amp; RAG Lead-Intelligence Pipeline</h3>
+            <p data-i18n="proj.1.desc">Collects public prospect data, analyzes needs with generative AI and detects buying signals for schools and universities.</p>
+            <div class="tags"><span>Python</span><span>OpenAI API</span><span>LangChain</span><span>RAG</span><span>BeautifulSoup</span></div>
+            <div class="project-details"><p data-i18n="proj.1.detail">Requests and BeautifulSoup gather public sources; an OpenAI + LangChain RAG layer scores intent and explains the signal; results are stored in SQLite and exposed through Streamlit.</p></div>
+            <button type="button" class="details-btn" data-i18n="proj.detailsBtn">View details</button>
+          </article>
+          <article class="project-card reveal" data-category="data">
+            <div class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg></div>
+            <span class="project-tag" data-i18n="proj.2.tag">Dashboard</span>
+            <h3 data-i18n="proj.2.title">Customer Intelligence Dashboard</h3>
+            <p data-i18n="proj.2.desc">An interactive Streamlit interface listing prospects, lead scores and exported outreach messages.</p>
+            <div class="tags"><span>Streamlit</span><span>SQLite</span><span>Pandas</span><span>Python</span></div>
+            <div class="project-details"><p data-i18n="proj.2.detail">Built during the TUT'TOP internship: filtering, scoring views and CSV message export, with a lightweight SQLite schema designed for fast iteration.</p></div>
+            <button type="button" class="details-btn" data-i18n="proj.detailsBtn">View details</button>
+          </article>
+          <article class="project-card reveal" data-category="web">
+            <div class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg></div>
+            <span class="project-tag" data-i18n="proj.3.tag">Back end</span>
+            <h3 data-i18n="proj.3.title">Intern-Management Web App</h3>
+            <p data-i18n="proj.3.desc">A Symfony application with CRUD operations, authentication and a relational schema for managing interns.</p>
+            <div class="tags"><span>PHP</span><span>Symfony</span><span>MySQL</span><span>MVC</span><span>PHPUnit</span></div>
+            <div class="project-details"><p data-i18n="proj.3.detail">Analyzed functional requirements, modeled the database, implemented the MVC back end and covered core logic with unit tests at La Paix Poulina Group Holding.</p></div>
+            <button type="button" class="details-btn" data-i18n="proj.detailsBtn">View details</button>
+          </article>
+          <article class="project-card placeholder-card reveal" data-category="ai">
+            <div class="project-icon"><svg class="icon" aria-hidden="true"><use href="#i-folder"></use></svg></div>
+            <span class="project-tag" data-i18n="proj.4.tag">Next up</span>
+            <h3 data-i18n="proj.4.title">Your next project goes here</h3>
+            <p data-i18n="proj.4.desc">Placeholder card — add a new model, an open-source contribution or a competition project.</p>
+            <div class="tags"><span>Soon</span></div>
+            <div class="project-details"><p data-i18n="proj.4.detail">Replace this block with your own case study: problem, approach, metrics and repo link.</p></div>
+            <button type="button" class="details-btn" data-i18n="proj.detailsBtn">View details</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label" data-i18n="skills.label">Toolkit</span>
+          <h2 data-i18n="skills.title">Skills I actually use</h2>
+          <p data-i18n="skills.subtitle">A stack built around data, machine learning and dependable engineering.</p>
+        </div>
+        <div class="skills-grid" id="skillsGrid">
+          <div class="skill-group reveal">
+            <h3><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg><span data-i18n="skills.cat1">Languages</span></h3>
+            <div class="chips"><span>Python</span><span>SQL</span><span>Java</span><span>C/C++</span><span>JavaScript</span><span>PHP</span></div>
+            <div class="skill-bar"><div class="skill-bar-head"><span>Python</span><span>90%</span></div><div class="bar"><i style="--level:90%"></i></div></div>
+            <div class="skill-bar"><div class="skill-bar-head"><span>SQL</span><span>85%</span></div><div class="bar"><i style="--level:85%"></i></div></div>
+          </div>
+          <div class="skill-group reveal">
+            <h3><svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg><span data-i18n="skills.cat2">Data &amp; AI</span></h3>
+            <div class="chips"><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>Spark</span><span>OpenAI API</span><span>Groq</span><span>LangChain</span><span>RAG</span></div>
+            <div class="skill-bar"><div class="skill-bar-head"><span>LangChain / RAG</span><span>85%</span></div><div class="bar"><i style="--level:85%"></i></div></div>
+            <div class="skill-bar"><div class="skill-bar-head"><span>Scikit-learn</span><span>80%</span></div><div class="bar"><i style="--level:80%"></i></div></div>
+          </div>
+          <div class="skill-group reveal">
+            <h3><svg class="icon" aria-hidden="true"><use href="#i-folder"></use></svg><span data-i18n="skills.cat3">Databases</span></h3>
+            <div class="chips"><span>MySQL</span><span>SQLite</span><span>PostgreSQL</span></div>
+            <div class="skill-bar"><div class="skill-bar-head"><span>MySQL / SQLite</span><span>85%</span></div><div class="bar"><i style="--level:85%"></i></div></div>
+          </div>
+          <div class="skill-group reveal">
+            <h3><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg><span data-i18n="skills.cat4">Visualization</span></h3>
+            <div class="chips"><span>Streamlit</span><span>Power BI</span><span>Matplotlib</span></div>
+            <div class="skill-bar"><div class="skill-bar-head"><span>Streamlit</span><span>85%</span></div><div class="bar"><i style="--level:85%"></i></div></div>
+          </div>
+          <div class="skill-group reveal">
+            <h3><svg class="icon" aria-hidden="true"><use href="#i-briefcase"></use></svg><span data-i18n="skills.cat5">MLOps &amp; Tools</span></h3>
+            <div class="chips"><span>Docker</span><span>CI/CD</span><span>Git</span><span>Linux</span><span>REST APIs</span></div>
+            <div class="skill-bar"><div class="skill-bar-head"><span>Git / CI-CD</span><span>80%</span></div><div class="bar"><i style="--level:80%"></i></div></div>
+          </div>
+          <div class="skill-group reveal">
+            <h3><svg class="icon" aria-hidden="true"><use href="#i-award"></use></svg><span data-i18n="skills.cat6">Coursework</span></h3>
+            <div class="chips"><span>Deep Learning</span><span>MLOps</span><span>Big Data</span><span>Cloud</span><span>Cybersecurity</span><span>Distributed Web</span></div>
+            <div class="skill-bar"><div class="skill-bar-head"><span>Deep Learning</span><span>75%</span></div><div class="bar"><i style="--level:75%"></i></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label" data-i18n="edu.label">Education</span>
+          <h2 data-i18n="edu.title">Engineering, with a data backbone</h2>
+        </div>
+        <div class="edu-card reveal">
+          <div class="edu-main">
+            <div class="edu-icon"><svg class="icon" aria-hidden="true"><use href="#i-award"></use></svg></div>
+            <div>
+              <span class="edu-date" data-i18n="edu.date">2023 – 2028 (expected)</span>
+              <h3 data-i18n="edu.degree">Engineering Degree (5-year program) — Data Analytics &amp; Science, Computer Science</h3>
+              <p class="edu-school">ESPRIT — École Supérieure Privée d'Ingénierie et de Technologies</p>
+              <p class="edu-place"><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg><span data-i18n="edu.location">Tunisia</span><span class="sep">·</span><span data-i18n="edu.status">Currently 4th year</span></p>
+            </div>
+          </div>
+          <div class="edu-coursework">
+            <span data-i18n="edu.coursework">Coursework</span>
+            <div class="chips">
+              <span>Databases</span><span>Advanced Machine Learning</span><span>Deep Learning</span><span>MLOps</span><span>Big Data</span><span>Cloud &amp; Virtualization</span><span>Cybersecurity</span><span>Distributed Web Architecture</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="events">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label" data-i18n="events.label">Beyond the classroom</span>
+          <h2 data-i18n="events.title">Events &amp; Hackathons</h2>
+          <p data-i18n="events.subtitle">This section is ready — drop in your real participation and results.</p>
+        </div>
+        <div class="cards-grid">
+          <article class="mini-card dashed reveal"><div class="mini-card-head"><svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg><span class="mini-badge" data-i18n="placeholder.badge">To complete</span></div><h3 data-i18n="events.1.title">Hackathon — add your edition</h3><p data-i18n="events.1.desc">Placeholder: the problem you solved, your role in the team and the final result.</p></article>
+          <article class="mini-card dashed reveal"><div class="mini-card-head"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg><span class="mini-badge" data-i18n="placeholder.badge">To complete</span></div><h3 data-i18n="events.2.title">Tech event or workshop</h3><p data-i18n="events.2.desc">Placeholder: event name, date, talk topic or workshop you attended.</p></article>
+          <article class="mini-card dashed reveal"><div class="mini-card-head"><svg class="icon" aria-hidden="true"><use href="#i-award"></use></svg><span class="mini-badge" data-i18n="placeholder.badge">To complete</span></div><h3 data-i18n="events.3.title">Competition or challenge</h3><p data-i18n="events.3.desc">Placeholder: ranking, team size and what you shipped.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label" data-i18n="certs.label">Credentials</span>
+          <h2 data-i18n="certs.title">Certifications</h2>
+          <p data-i18n="certs.subtitle">Ready for your certificates — add issuer, date and verification link.</p>
+        </div>
+        <div class="cards-grid">
+          <article class="mini-card dashed reveal"><div class="mini-card-head"><svg class="icon" aria-hidden="true"><use href="#i-award"></use></svg><span class="mini-badge" data-i18n="placeholder.badge">To complete</span></div><h3 data-i18n="certs.1.title">Professional certification</h3><p data-i18n="certs.1.desc">Placeholder: certificate name, issuing organization and year.</p></article>
+          <article class="mini-card dashed reveal"><div class="mini-card-head"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg><span class="mini-badge" data-i18n="placeholder.badge">To complete</span></div><h3 data-i18n="certs.2.title">Online course certificate</h3><p data-i18n="certs.2.desc">Placeholder: platform, subject and completion date.</p></article>
+          <article class="mini-card dashed reveal"><div class="mini-card-head"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg><span class="mini-badge" data-i18n="placeholder.badge">To complete</span></div><h3 data-i18n="certs.3.title">Cloud or MLOps badge</h3><p data-i18n="certs.3.desc">Placeholder: provider, badge level and validation details.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="languages">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label" data-i18n="lang.label">Languages</span>
+          <h2 data-i18n="lang.title">How I communicate</h2>
+          <p data-i18n="lang.subtitle">This site is available in three languages — switch anytime in the navigation.</p>
+        </div>
+        <div class="language-grid">
+          <div class="language-card reveal"><span class="lang-code">EN</span><h3 data-i18n="lang.en">English</h3><p data-i18n="lang.enLevel">B2 — Independent</p><div class="bar"><i style="--level:72%"></i></div></div>
+          <div class="language-card reveal"><span class="lang-code">FR</span><h3 data-i18n="lang.fr">French</h3><p data-i18n="lang.frLevel">B2 — Independent</p><div class="bar"><i style="--level:72%"></i></div></div>
+          <div class="language-card reveal"><span class="lang-code">AR</span><h3 data-i18n="lang.ar">Arabic</h3><p data-i18n="lang.arLevel">Native</p><div class="bar"><i style="--level:100%"></i></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <span class="section-label" data-i18n="contact.label">Contact</span>
+          <h2 data-i18n="contact.title">Let's build something useful</h2>
+          <p class="lead" data-i18n="contact.subtitle">Looking for a Data Science or AI engineering internship in Summer 2027 — or just want to talk about RAG systems?</p>
+          <div class="contact-list">
+            <a href="mailto:dhekerderouiche04@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg><span><small data-i18n="contact.emailLabel">Email</small>dhekerderouiche04@gmail.com</span></a>
+            <a href="tel:+21620244726"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg><span><small data-i18n="contact.phoneLabel">Phone</small>+216 20 244 726</span></a>
+            <div><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg><span><small data-i18n="contact.locationLabel">Location</small><span data-i18n="contact.location">Hammamet, Nabeul, Tunisia</span></span></div>
+            <a href="https://www.linkedin.com/in/dheker-derouiche" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg><span><small>LinkedIn</small>linkedin.com/in/dheker-derouiche</span></a>
+            <a href="https://github.com/DhekerDerouich" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg><span><small>GitHub</small>github.com/DhekerDerouich</span></a>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <h3 data-i18n="contact.formTitle">Send a message</h3>
+          <label><span data-i18n="contact.name">Your name</span><input type="text" name="name" required data-i18n-placeholder="contact.namePlaceholder" placeholder="Dheker Derouiche"></label>
+          <label><span data-i18n="contact.email">Your email</span><input type="email" name="email" required data-i18n-placeholder="contact.emailPlaceholder" placeholder="you@example.com"></label>
+          <label><span data-i18n="contact.message">Your message</span><textarea name="message" rows="4" required data-i18n-placeholder="contact.messagePlaceholder" placeholder="Tell me about the role or project..."></textarea></label>
+          <button class="btn btn-primary" type="submit"><span data-i18n="contact.send">Send message</span><svg class="icon flip" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+          <p class="form-note" data-i18n="contact.note">This opens your email app with the message ready to send.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><span class="brand-mark">DD</span><span>Dheker Derouiche</span></div>
+      <p data-i18n="footer.text">Designed and built from scratch — data, AI and a lot of curiosity.</p>
+      <div class="footer-links"><a href="https://github.com/DhekerDerouich" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a><a href="https://www.linkedin.com/in/dheker-derouiche" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg></a><a href="mailto:dhekerderouiche04@gmail.com" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></a></div>
+    </div>
+  </footer>
+
+  <button type="button" class="to-top" id="toTop" data-i18n-aria="footer.back" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="#i-top"></use></svg></button>
+  <script src="script.js"></script>
+</body>
+</html>
