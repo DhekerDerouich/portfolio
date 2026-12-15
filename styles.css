@@ -1183,6 +1183,20 @@ button {
   margin-bottom: 0.55rem;
 }
 
+.mini-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.9rem;
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.mini-link:hover {
+  color: var(--accent-strong);
+}
+
 .language-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
